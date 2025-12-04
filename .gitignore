@@ -1,0 +1,72 @@
+# ===========================
+# Ignore trained model files
+# ===========================
+*.h5
+*.pt
+*.ckpt
+
+# Ignore model folders
+models/
+logs/
+checkpoints/
+
+# ===========================
+# Ignore datasets
+# ===========================
+STAGE 1/DATASET RAW/
+STAGE 1/PRE PROCESSED DATA/
+STAGE 1/CYCLEGAN_GENERATED/
+
+STAGE 2/Dataset/
+STAGE 2/preprocessed_dataset/
+
+Dataset/
+dataset/
+data/
+RAW/
+processed/
+
+# ===========================
+# KEEP evaluation results
+# (do NOT ignore)
+# ===========================
+!STAGE 1/evaluation_results/**
+!STAGE 2/resvit_evaluation_results/**
+
+# ===========================
+# Ignore evaluation outputs except stage results
+# ===========================
+evaluation_results/
+results/
+outputs/
+samples/
+
+# BUT keep folders inside Stage 1 and Stage 2
+!STAGE 1/evaluation_results/
+!STAGE 2/resvit_evaluation_results/
+
+# ===========================
+# Ignore images globally
+# ===========================
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+
+# BUT allow eval images inside Stage 1 and Stage 2
+!STAGE 1/evaluation_results/*.png
+!STAGE 2/resvit_evaluation_results/*.png
+!STAGE 1/evaluation_results/*.jpg
+!STAGE 2/resvit_evaluation_results/*.jpg
+
+# ===========================
+# Python cache
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp folders
+tmp/
+temp/
