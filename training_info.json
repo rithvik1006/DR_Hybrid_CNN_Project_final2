@@ -1,0 +1,40 @@
+{
+  "timestamp": "2025-11-26 02:24:49",
+  "model_type": "Custom Deep Learning (NO Pretrained)",
+  "architecture": "Custom ResNet + Attention",
+  "model_name": "best_custom_7class_model.h5",
+  "dataset": "./preprocessed_dataset",
+  "total_samples": 35000,
+  "train_samples": 28000,
+  "val_samples": 7000,
+  "num_classes": 7,
+  "class_names": [
+    "DR_1_Mild",
+    "DR_2_Moderate",
+    "DR_3_Severe",
+    "DR_4_Proliferative",
+    "cataract",
+    "glaucoma",
+    "normal"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 8,
+  "epochs_trained": 50,
+  "initial_lr": 0.001,
+  "best_val_accuracy": 0.5852857232093811,
+  "final_val_accuracy": 0.556857168674469,
+  "overall_test_accuracy": 0.5568571428571428,
+  "features": [
+    "Residual connections",
+    "Channel attention",
+    "Spatial attention",
+    "Batch normalization",
+    "Dropout",
+    "Heavy augmentation"
+  ],
+  "pretrained": false,
+  "trained_from_scratch": true
+}
